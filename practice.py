@@ -157,3 +157,9 @@ class bike:
 bullet=bike("Bullet",2020,"Black")
 print(bullet.speed())
 print(bullet.display())
+
+a=10
+b=90
+sub=a-b
+print(sub)
+
